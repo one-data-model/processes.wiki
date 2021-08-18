@@ -20,6 +20,7 @@ understanding the coverage in expertise we have achieved.
 |-----------------|-------------------|-----------------|--------------|-----------------|
 | Carsten Bormann | IETF              | self            |              |                 |
 | Michael Koster  | IETF, W3C         | Carsten Bormann |              |                 |
-| Simon Slupik    | Bluetooth         | Carsten Bormann |              |                 |
+| Simon Slupik    | Bluetooth         | Carsten Bormann | Ari Keränen     | Yes             |
 | Niklas Widell   | (Secretary)       | self            | Carsten Bormann |                 |
-| Ari Keränen     | IPSO              | Niklas Widell   | Carsten Bormann |                 |     
+| Ari Keränen     | IPSO              | Niklas Widell   | Carsten Bormann |                 |
+| Bruce Nordman   | Energy            | self            |                 |                 |     
