@@ -24,4 +24,4 @@ understanding the coverage in expertise we have achieved.
 | Niklas Widell       | (Secretary)       | self            | Carsten Bormann |                 |
 | Ari Keränen         | IPSO              | Niklas Widell   | Carsten Bormann |                 |
 | Bruce Nordman       | Energy            | self            | Ari Keränen     |                 |
-| Wouter van der Beek | OCF               | Ari Keränen     |                 |                 |
+| Wouter van der Beek | OCF               | Ari Keränen     | Michael Koster                |                 |
