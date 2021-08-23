@@ -16,11 +16,12 @@ The recognition of one or more approximate "Home Ecosystem(s)" is not
 indicating any affiliation or formal representation, but might help
 understanding the coverage in expertise we have achieved.
 
-| Nominee         | Home Ecosystem(s) | (1) Nominator   | (2) Seconder | (3) Acceptance? |
-|-----------------|-------------------|-----------------|--------------|-----------------|
-| Carsten Bormann | IETF              | self            |              |                 |
-| Michael Koster  | IETF, W3C         | Carsten Bormann |              |                 |
-| Simon Slupik    | Bluetooth         | Carsten Bormann | Ari Keränen     | Yes             |
-| Niklas Widell   | (Secretary)       | self            | Carsten Bormann |                 |
-| Ari Keränen     | IPSO              | Niklas Widell   | Carsten Bormann |                 |
-| Bruce Nordman   | Energy            | self            |                 |                 |     
+| Nominee             | Home Ecosystem(s) | (1) Nominator   | (2) Seconder    | (3) Acceptance? |
+|---------------------+-------------------+-----------------+-----------------+-----------------|
+| Carsten Bormann     | IETF              | self            | Ari Keränen     | Yes             |
+| Michael Koster      | IETF, W3C         | Carsten Bormann | Ari Keränen     |                 |
+| Simon Slupik        | Bluetooth         | Carsten Bormann | Ari Keränen     | Yes             |
+| Niklas Widell       | (Secretary)       | self            | Carsten Bormann |                 |
+| Ari Keränen         | IPSO              | Niklas Widell   | Carsten Bormann |                 |
+| Bruce Nordman       | Energy            | self            | Ari Keränen     |                 |
+| Wouter van der Beek | OCF               | Ari Keränen     |                 |                 |
