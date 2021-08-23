@@ -19,9 +19,9 @@ understanding the coverage in expertise we have achieved.
 | Nominee             | Home Ecosystem(s) | (1) Nominator   | (2) Seconder    | (3) Acceptance? |
 |---------------------|-------------------|-----------------|-----------------|-----------------|
 | Carsten Bormann     | IETF              | self            | Ari Keränen     | Yes             |
-| Michael Koster      | IETF, W3C         | Carsten Bormann | Ari Keränen     |                 |
+| Michael Koster      | IETF, W3C         | Carsten Bormann | Ari Keränen     | Yes                |
 | Simon Slupik        | Bluetooth         | Carsten Bormann | Ari Keränen     | Yes             |
-| Niklas Widell       | (Secretary)       | self            | Carsten Bormann |                 |
-| Ari Keränen         | IPSO              | Niklas Widell   | Carsten Bormann |                 |
-| Bruce Nordman       | Energy            | self            | Ari Keränen     |                 |
-| Wouter van der Beek | OCF               | Ari Keränen     | Michael Koster                |                 |
+| Niklas Widell       | (Secretary)       | self            | Carsten Bormann | Yes                |
+| Ari Keränen         | IPSO              | Niklas Widell   | Carsten Bormann | Yes                |
+| Bruce Nordman       | Energy            | self            | Ari Keränen     | Yes                |
+| Wouter van der Beek | OCF               | Ari Keränen     | Michael Koster                |  Yes               |
