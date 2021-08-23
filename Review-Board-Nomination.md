@@ -25,3 +25,7 @@ understanding the coverage in expertise we have achieved.
 | Ari Keränen         | IPSO              | Niklas Widell   | Carsten Bormann | Yes                |
 | Bruce Nordman       | Energy            | self            | Ari Keränen     | Yes                |
 | Wouter van der Beek | OCF               | Ari Keränen     | Michael Koster                |  Yes               |
+
+In the 2021-08-23 OneDM meeting, we agreed to go ahead with the adoption process based on this Review Board.
+An initial term limit of 6 months is understood, so we will renominate in February 2022.
+The long-term view is that a term limit (reconfirmation) of 1 year is appropriate for the long run.
