@@ -17,7 +17,7 @@ indicating any affiliation or formal representation, but might help
 understanding the coverage in expertise we have achieved.
 
 | Nominee             | Home Ecosystem(s) | (1) Nominator   | (2) Seconder    | (3) Acceptance? |
-|---------------------+-------------------+-----------------+-----------------+-----------------|
+|---------------------|-------------------|-----------------|-----------------|-----------------|
 | Carsten Bormann     | IETF              | self            | Ari Keränen     | Yes             |
 | Michael Koster      | IETF, W3C         | Carsten Bormann | Ari Keränen     |                 |
 | Simon Slupik        | Bluetooth         | Carsten Bormann | Ari Keränen     | Yes             |
